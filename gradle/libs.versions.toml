@@ -15,4 +15,4 @@ kover = { id = "org.jetbrains.kotlinx.kover", version = "0.9.11" }
 [versions]
 aboutlibraries = "15.3.0"
 agp = "9.5.3"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
