@@ -1,6 +1,6 @@
 [voicevox-core-java-packages]
 fetch.url = "https://github.com/VOICEVOX/voicevox_core/releases/download/$ver/java_packages.zip"
-src.manual = "0.17.1"
+src.manual = "0.17.2"
 
 [voicevox-onnxruntime-android-arm64]
 fetch.url = "https://github.com/VOICEVOX/onnxruntime-builder/releases/download/voicevox_onnxruntime-$ver/voicevox_onnxruntime-android-arm64-$ver.tgz"
