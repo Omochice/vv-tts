@@ -8,8 +8,8 @@ src.manual = "1.23.2"
 
 [voicevox-vvm-readme]
 fetch.url = "https://github.com/VOICEVOX/voicevox_vvm/releases/download/$ver/README.txt"
-src.manual = "0.17.1"
+src.manual = "0.18.0"
 
 [voicevox-vvm-terms]
 fetch.url = "https://github.com/VOICEVOX/voicevox_vvm/releases/download/$ver/TERMS.txt"
-src.manual = "0.17.1"
+src.manual = "0.18.0"
